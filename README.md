@@ -97,7 +97,7 @@ To the fullest extent permitted by applicable law, the authors, copyright holder
 
 ## License
 
-Copyright © 2026 Jiawen Wang. Job Proto Hunt is free software distributed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). You may use, modify and redistribute it under those terms. If you distribute a modified version, mark your changes and their dates, preserve applicable notices and provide the corresponding source as required by the license. The separate terms for the postcode dataset are described below.
+Copyright © 2026 Jiawen Wang. Job Proto Hunt is available under the [MIT License](LICENSE). You may use, modify, distribute and sell the software. Include the copyright and permission notices in all copies or substantial portions of the software.
 
 ## Data attribution
 
