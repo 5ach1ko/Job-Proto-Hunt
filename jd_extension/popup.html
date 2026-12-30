@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<style>
+body{width:320px;margin:18px;font:14px/1.6 "Segoe UI",sans-serif;color:#143247}
+strong{color:#007666}p{margin:8px 0 0}
+[hidden]{display:none!important}
+button{display:block;width:100%;margin-top:8px;padding:7px 10px;border:1px solid #007666;border-radius:6px;background:#007666;color:#fff;font:inherit;cursor:pointer}
+button.secondary{background:#fff;color:#007666}
+button:disabled{opacity:.55;cursor:default}
+#search-wake{font-size:12px;color:#4a6273}
+#search-wake a{color:#007666;font-weight:700}
+</style>
+<strong>Job Proto Hunt · Job import · 1.3.20</strong>
+<p id="status" role="status">Reading the job description…</p>
+<div id="search-panel" hidden>
+  <button id="import-search" type="button">Import all jobs on this page</button>
+  <button id="copy-current" class="secondary" type="button">Copy current job</button>
+  <p id="search-wake">Desktop app closed? <a id="wake-main" href="jph-import://open">Open desktop app</a>, or launch Job Proto Hunt manually and try again. You can close this popup once the import starts.</p>
+</div>
+<script src="popup.js"></script></html>
