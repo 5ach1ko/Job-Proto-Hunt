@@ -35,7 +35,7 @@ class LibraryTests(unittest.TestCase):
         with Library(self.path) as db:
             j=db.get_by_source("linkedin","3912345678")
             jid=j["job_id"]
-            j.update(location="Glen Waverley VIC",jd="Australian citizens only. Minimum 5 years required.")
+            j.update(location="South Wharf VIC",jd="Australian citizens only. Minimum 5 years required.")
             db.save(jid,j,True)
             db.stage(jid,"Interview")
         import_files(self.files,self.path)
@@ -43,7 +43,7 @@ class LibraryTests(unittest.TestCase):
             row=db.detail(jid)
             self.assertEqual(row["jd_label"],"Confirmed")
             self.assertEqual(row["analysis"]["identity"],"CITIZEN")
-            self.assertTrue(matches(row,"Waverley","LinkedIn","Skip","Interview"))
+            self.assertTrue(matches(row,"Wharf","LinkedIn","Skip","Interview"))
             self.assertEqual(row["jd"],j["jd"])
             db.save(jid,row,False)
             self.assertEqual(db.detail(jid)["jd_label"],"Excerpt")

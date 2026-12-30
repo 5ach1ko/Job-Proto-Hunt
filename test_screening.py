@@ -156,11 +156,11 @@ class ScreeningTests(unittest.TestCase):
         self.assertEqual(remote["decision"], "Keep")
 
         unknown_vic = screening.screen(
-            job(location="", company_address="Glen Waverley VIC 3150")
+            job(location="", company_address="Southbank VIC 3006")
         )
         self.assertEqual(unknown_vic["decision"], "Keep")
         self.assertIn("Location unclear", unknown_vic["location"]["detail"])
-        self.assertNotIn("Glen Waverley", unknown_vic["location"]["detail"])
+        self.assertNotIn("Southbank", unknown_vic["location"]["detail"])
 
         unknown_nsw = screening.screen(
             job(location="", company_address="Sydney NSW")

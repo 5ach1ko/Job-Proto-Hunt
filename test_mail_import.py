@@ -15,7 +15,7 @@ class AlertCards(unittest.TestCase):
                     url=f"https://www.linkedin.com/comm/jobs/view/{sid}/"
                     return (f'<a href="{url}?src=logo"><img></a><a href="{url}">{title}</a>'
                             f'<p>{employer} &middot; {location}</p><p>{note}</p>')
-                markup=card(1001,"Graduate Analyst","First Group","Glen Waverley, VIC (Hybrid)",badge)
+                markup=card(1001,"Graduate Analyst","First Group","Southbank, VIC (Hybrid)",badge)
                 markup+=card(1002,"Connections Analyst","Second Group","Richmond, VIC","Easy Apply")
                 jobs=mail_import.parse_eml(make_email(html=markup),"auto")
                 self.assertEqual(len(jobs),2)

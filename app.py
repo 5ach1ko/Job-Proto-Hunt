@@ -403,7 +403,7 @@ def main():
     ttk.Separator(panel).pack(fill='x',pady=10)
     label('02    Melbourne location  ·  Offline check',True)
     label('Job location (suburb, city or postcode)')
-    job=entry('Glen Waverley VIC 3150')
+    job=entry('Melbourne VIC 3000')
     label('Company address (if location is unclear)')
     company=entry()
     result=label('',True)

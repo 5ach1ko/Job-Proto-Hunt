@@ -5,8 +5,8 @@ import core
 class Tests(unittest.TestCase):
     def test_location(self):
         for job,company,expected in [
-            ('Hawthorn VIC 3122','','Hawthorn'),('Glen Waverley, Melbourne VIC','','Glen Waverley'),
-            ('3150','','Possible suburb'),('Sydney or Melbourne','','Keep'),('Geelong VIC','Melbourne','Skip'),
+            ('Hawthorn VIC 3122','','Hawthorn'),('Southbank, Melbourne VIC','','Southbank'),
+            ('3006','','Possible suburb'),('Sydney or Melbourne','','Keep'),('Geelong VIC','Melbourne','Skip'),
             ('Sydney NSW','Melbourne','Skip'),('Australia Remote','Sydney','Keep'),
             ('Remote NSW only','Melbourne','Skip'),('Australia','Victoria, Australia','Keep'),
             ('','Hawthorn VIC','Keep'),('','Sydney NSW','Skip'),('','','Skip')]:
