@@ -2,6 +2,8 @@ NO MORE TAILORING RESUME ONE BY ONE, send your Job description, your resume, you
 
 # Job Proto Hunt
 
+Created by [Jiawen Wang](https://github.com/5ach1ko).
+
 Job Proto Hunt is a Windows desktop app for collecting job postings, comparing requirements with a resume, and tracking applications. It includes a Chromium extension for importing job search results from LinkedIn, SEEK Australia and Indeed Australia.
 
 The job library runs locally in SQLite. You can add jobs, import email files, screen descriptions and track progress without an AI account. Applying for a job is a manual step.
@@ -95,7 +97,7 @@ To the fullest extent permitted by applicable law, the authors, copyright holder
 
 ## License
 
-Copyright © 2026 5ach1ko. Job Proto Hunt is free software distributed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). You may use, modify and redistribute it under those terms. If you distribute a modified version, mark your changes and their dates, preserve applicable notices and provide the corresponding source as required by the license. The separate terms for the postcode dataset are described below.
+Copyright © 2026 Jiawen Wang. Job Proto Hunt is free software distributed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). You may use, modify and redistribute it under those terms. If you distribute a modified version, mark your changes and their dates, preserve applicable notices and provide the corresponding source as required by the license. The separate terms for the postcode dataset are described below.
 
 ## Data attribution
 
